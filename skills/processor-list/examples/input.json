@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "mail-vendor",
+    "card-vendor"
+  ],
+  "used": [
+    "mail-vendor"
+  ]
+}
